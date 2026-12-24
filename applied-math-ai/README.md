@@ -10,6 +10,8 @@ Each report describes what changed, compares it with the previous evidence and l
 
 ## Reports
 
+- 2026-12-23 — [Research access and verification become practical constraints](reports/2026-12-23-research-access-and-verification.md): new proof claim, frontier-model access restrictions, and labor-market evidence.
+
 Dated reports appear here in reverse chronological order. Weeks without a material change have no entry.
 
 [Back to QAlexNet](../README.md)
